@@ -1,8 +1,10 @@
 {
   "HomePage": {
-    "title": "Olá mundo"
+    "title": "Olá mundo",
+    "seePosts": "Ver postagens"
   },
   "Posts": {
+    "all": "Todas as postagens",
     "title": "Postagem {id}"
   }
 }

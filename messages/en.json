@@ -1,8 +1,10 @@
 {
   "HomePage": {
-    "title": "Hello world"
+    "title": "Hello world",
+    "seePosts": "See posts"
   },
   "Posts": {
+    "all": "All posts",
     "title": "Post {id}"
   }
 }
