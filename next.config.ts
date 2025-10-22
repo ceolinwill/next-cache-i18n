@@ -4,6 +4,9 @@ import createNextIntlPlugin from "next-intl/plugin";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   typedRoutes: true,
+  experimental: {
+    turbopackFileSystemCacheForDev: true,
+  },
 };
 
 const withNextIntl = createNextIntlPlugin();

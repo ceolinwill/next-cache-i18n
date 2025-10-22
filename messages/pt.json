@@ -1,5 +1,8 @@
 {
   "HomePage": {
     "title": "Olá mundo"
+  },
+  "Posts": {
+    "title": "Postagem {id}"
   }
 }
