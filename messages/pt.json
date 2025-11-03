@@ -6,5 +6,9 @@
   "Posts": {
     "all": "Todas as postagens",
     "title": "Postagem {id}"
+  },
+  "LocaleSwitcher": {
+    "label": "Alterar idioma",
+    "locale": "{locale, select, pt {🇧🇷 Português} en {🇺🇸 English} es {🇪🇸 Español} other {Desconhecido}}"
   }
 }

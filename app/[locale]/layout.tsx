@@ -4,6 +4,8 @@ import "../globals.css";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
+import { Suspense } from "react";
+import { LocaleSwitcher } from "@/components/locale-switcher";
 import { routing } from "@/i18n/routing";
 
 const geistSans = Geist({
@@ -42,7 +44,15 @@ export default async function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} p-4 antialiased`}
       >
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <nav className="bg-neutral-50 p-4">
+            <Suspense>
+              <LocaleSwitcher />
+            </Suspense>
+          </nav>
+
+          {children}
+        </NextIntlClientProvider>
       </body>
     </html>
   );
